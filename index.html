@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <h1>Feedback System</h1>
+
+    <div id="overallRating">
+        <h3>Overall rating</h3>
+        <ul id="ratingCount">
+            <li>⭐ 1 : 0</li>
+            <li>⭐⭐ 2 : 0</li>
+            <li>⭐⭐⭐ 3 : 0</li>
+            <li>⭐⭐⭐⭐ 4 : 0</li>
+            <li>⭐⭐⭐⭐⭐ 5 : 0</li>
+        </ul>
+    </div>
+<br><br><br>
+    <div id="enterFeedback">
+        <h3>Feedback Form</h3>
+        <form id="feedbackForm" onsubmit="handleFormSubmit(event)">
+            <label for="name">Enter Your Name: </label>
+            <input type="text" id = "name" name="name">
+            <label for="selectedRating">Choose Rating: </label>
+            <select name="selectedRating" id="selectedRating">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+
+            <button type="submit" id="submitButton">Submit Rating</button>
+        </form>
+    </div>
+<br><br><br><br>
+    <div id="allFeedback">
+        <h2>All Feedback</h2>
+        <ul id = feedbackList>
+            
+        </ul>
+    </div>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="/function.js"></script>
+</html>
